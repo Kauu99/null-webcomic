@@ -24,17 +24,58 @@
             width: 100%;
             height: auto;
         }
+
+        .choices {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 60px 20px;
+}
+
+.choices button {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    width: 100%;
+    max-width: 400px;
+}
+
+.choices button img {
+    width: 100%;
+    height: auto;
+    transition: transform 0.2s;
+}
+
+.choices button:hover img {
+    transform: scale(1.05);
+}
     </style>
 
 </head>
 
 <body>
 
-    <main class="comic">
+   <main class="comic">
 
-        <img src="prologue.png" alt="Chapter One of Null">
+    <!-- Main chapter artwork -->
+    <img src="prologue.png" alt="Chapter One of Null">
 
-    </main>
+    <!-- Interactive choices -->
+    <section class="choices">
+
+        <button>
+            <img src="choice 1 box.png" alt="Activate sprinkler system">
+        </button>
+
+        <button>
+            <img src="choice 2 box.png" alt="Do nothing">
+        </button>
+
+    </section>
+
+</main>
 
 </body>
 
