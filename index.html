@@ -27,18 +27,40 @@
         }
 
         .start-button {
-            position: absolute;
+    position: absolute;
 
-            left: 50%;
-            top: 60%;
+    left: 50%;
+    top: 60%;
 
-            transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
 
-            width: 20%;
-            cursor: pointer;
+    width: 20%;
+    cursor: pointer;
+}
 
-            transition: 0.3s;
-        }
+.start-button img {
+    width: 100%;
+    display: block;
+
+    animation: breathe 3s ease-in-out infinite;
+}
+
+@keyframes breathe {
+    0%, 100% {
+        transform: scale(1);
+        filter: brightness(1) drop-shadow(0 0 5px #0066ff);
+    }
+
+    50% {
+        transform: scale(1.03);
+        filter: brightness(1.25) drop-shadow(0 0 15px #0088ff);
+    }
+}
+
+.start-button:hover img {
+    animation-play-state: paused;
+    filter: brightness(1.5) drop-shadow(0 0 20px #0088ff);
+}
 
         .start-button:hover {
             filter: brightness(1.4);
@@ -48,6 +70,12 @@
             width: 100%;
             display: block;
         }
+
+        @media (prefers-reduced-motion: reduce) {
+    .start-button img {
+        animation: none;
+    }
+}
     </style>
 
 </head>
