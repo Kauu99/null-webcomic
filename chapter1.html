@@ -65,18 +65,45 @@
     <!-- Interactive choices -->
     <section class="choices">
 
-        <button>
+        <button onclick="showResponse('sprinkler')">
             <img src="choice 1 box.png" alt="Activate sprinkler system">
         </button>
 
-        <button>
+        <button onclick="showResponse('nothing')">
             <img src="choice 2 box.png" alt="Do nothing">
-        </button>
+         </button>>
 
     </section>
 
-</main>
+    <section id="response" style="display: none; color: white; text-align: center; padding: 50px;">
 
+    <p id="responseText"></p>
+
+</section>
+
+</main>
+<script>
+
+function showResponse(choice) {
+
+    const response = document.getElementById("response");
+    const responseText = document.getElementById("responseText");
+
+    if (choice === "sprinkler") {
+
+        responseText.textContent = "The sprinkler system activates.";
+
+    } else if (choice === "nothing") {
+
+        responseText.textContent = "Epsilon remains silent.";
+
+    }
+
+    response.style.display = "block";
+
+}
+
+</script>
 </body>
 
 </html>
