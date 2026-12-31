@@ -10,20 +10,42 @@
     <style>
         body {
             margin: 0;
-            padding: 0;
             background-color: black;
+            color: white;
+            font-family: Arial, sans-serif;
+
+            min-height: 100vh;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
         }
 
-        .comic {
-            width: 100%;
-            max-width: 800px;
-            margin: 0 auto;
+        h1 {
+            font-size: 80px;
+            letter-spacing: 15px;
         }
 
-        .comic img {
-            display: block;
-            width: 100%;
-            height: auto;
+        p {
+            color: #aaaaaa;
+            margin-bottom: 40px;
+        }
+
+        .start-button {
+            display: inline-block;
+            padding: 15px 35px;
+
+            border: 1px solid white;
+            color: white;
+            text-decoration: none;
+
+            transition: 0.3s;
+        }
+
+        .start-button:hover {
+            background-color: white;
+            color: black;
         }
     </style>
 
@@ -31,9 +53,15 @@
 
 <body>
 
-    <main class="comic">
+    <main>
 
-        <img src="prologue.png" alt="The opening sequence of Null">
+        <h1>NULL</h1>
+
+        <p>An interactive science-fiction webcomic.</p>
+
+        <a href="chapter1.html" class="start-button">
+            BEGIN STORY
+        </a>
 
     </main>
 
