@@ -11,41 +11,42 @@
         body {
             margin: 0;
             background-color: black;
-            color: white;
-            font-family: Arial, sans-serif;
-
-            min-height: 100vh;
-
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
         }
 
-        h1 {
-            font-size: 80px;
-            letter-spacing: 15px;
+        .homepage {
+            position: relative;
+            width: 100%;
+            max-width: 1920px;
+            margin: auto;
         }
 
-        p {
-            color: #aaaaaa;
-            margin-bottom: 40px;
+        .background {
+            display: block;
+            width: 100%;
+            height: auto;
         }
 
         .start-button {
-            display: inline-block;
-            padding: 15px 35px;
+            position: absolute;
 
-            border: 1px solid white;
-            color: white;
-            text-decoration: none;
+            left: 50%;
+            top: 60%;
+
+            transform: translate(-50%, -50%);
+
+            width: 20%;
+            cursor: pointer;
 
             transition: 0.3s;
         }
 
         .start-button:hover {
-            background-color: white;
-            color: black;
+            filter: brightness(1.4);
+        }
+
+        .start-button img {
+            width: 100%;
+            display: block;
         }
     </style>
 
@@ -53,14 +54,14 @@
 
 <body>
 
-    <main>
+    <main class="homepage">
 
-        <h1>NULL</h1>
-
-        <p>An interactive science-fiction webcomic.</p>
+        <img src="index page bg.png"
+             class="background"
+             alt="Eden Control Room">
 
         <a href="chapter1.html" class="start-button">
-            BEGIN STORY
+            <img src="index page button.png" alt="Start Story">
         </a>
 
     </main>
