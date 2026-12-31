@@ -75,9 +75,9 @@
 
     </section>
 
-    <section id="response" style="display: none; color: white; text-align: center; padding: 50px;">
+    <section id="response" style="display: none;">
 
-    <p id="responseText"></p>
+    <img id="responseImage" src="" alt="The result of your choice">
 
 </section>
 
@@ -87,15 +87,15 @@
 function showResponse(choice) {
 
     const response = document.getElementById("response");
-    const responseText = document.getElementById("responseText");
+    const responseImage = document.getElementById("responseImage");
 
     if (choice === "sprinkler") {
 
-        responseText.textContent = "The sprinkler system activates.";
+        responseImage.src = "response-sprinkler.png";
 
     } else if (choice === "nothing") {
 
-        responseText.textContent = "Epsilon remains silent.";
+        responseImage.src = "response-nothing.png";
 
     }
 
